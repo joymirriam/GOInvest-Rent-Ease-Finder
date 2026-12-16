@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -45 720 680" role="img" aria-label="Indicative floor plan">
+<rect x="0" y="0" width="680" height="600" fill="#ffffff" stroke="#263238" stroke-width="8"/>
+<text x="340" y="-15" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#263238">Indicative 2 Bedroom Layout</text>
+<rect x="0" y="0" width="340" height="260" fill="#f2f6f3" stroke="#455a64" stroke-width="5"/>
+<text x="170.0" y="130.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="22" fill="#263238">Living / Dining</text>
+<rect x="340" y="0" width="340" height="260" fill="#f2f6f3" stroke="#455a64" stroke-width="5"/>
+<text x="510.0" y="130.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="22" fill="#263238">Bedroom 1</text>
+<rect x="0" y="260" width="220" height="190" fill="#f2f6f3" stroke="#455a64" stroke-width="5"/>
+<text x="110.0" y="355.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="22" fill="#263238">Kitchen</text>
+<rect x="220" y="260" width="290" height="190" fill="#f2f6f3" stroke="#455a64" stroke-width="5"/>
+<text x="365.0" y="355.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="22" fill="#263238">Bedroom 2</text>
+<rect x="510" y="260" width="170" height="190" fill="#f2f6f3" stroke="#455a64" stroke-width="5"/>
+<text x="595.0" y="355.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-size="22" fill="#263238">Bathroom</text>
+<text x="340" y="635" text-anchor="middle" font-family="Arial" font-size="15" fill="#64748b">Concept illustration only • Not to scale • Confirm actual layout and dimensions</text></svg>

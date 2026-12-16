@@ -1,0 +1,22 @@
+# Local database configuration
+config.php
+DATABASE FILE/
+
+# Environment files and secrets
+.env
+.env.*
+
+# Dependencies
+vendor/
+node_modules/
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
