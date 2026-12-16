@@ -1,16 +1,20 @@
 # GOInvest Rent Ease Finder
 
-GOInvest Rent Ease Finder is a web-based property rental platform developed to help users find rental properties based on their preferences and location.
+GOInvest Rent Ease Finder is a web-based property rental platform developed to help users discover rental properties based on their preferences, property details and neighbourhood information.
 
-## Features
+## Homepage Preview
 
-- User registration and login.
-- Property browsing and search.
-- Property details and specifications.
-- Property enquiry submission.
-- User profile management.
-- Neighbourhood matching.
-- Admin dashboard for property and user management.
+![GOInvest Rent Ease Finder Homepage](screenshots/homepage.png)
+
+## Project Features
+
+- **User Registration and Login:** Allows users to create accounts and securely access the platform.
+- **Property Browsing:** Enables users to explore available rental properties.
+- **Property Details:** Displays property descriptions, specifications and other relevant information.
+- **Property Enquiries:** Allows users to submit enquiries about properties.
+- **User Profile Management:** Enables users to manage their account information.
+- **Neighbourhood Matching:** Helps users explore neighbourhoods based on their preferences.
+- **Admin Management:** Provides administrative functionality for managing properties and users.
 
 ## Technologies Used
 
@@ -22,34 +26,53 @@ GOInvest Rent Ease Finder is a web-based property rental platform developed to h
 - Bootstrap
 - XAMPP
 
-## Getting Started
+## Installation and Setup
 
 ### Prerequisites
+
 - XAMPP
 - PHP
 - MySQL
 - Web browser
 
-### Installation
+### Steps
 
-1. Clone this repository:
+1. Clone the repository:
+
    ```bash
    git clone https://github.com/joymirriam/GOInvest-Rent-Ease-Finder.git
    ```
+
 2. Move the project folder into your XAMPP `htdocs` directory.
-3. Start Apache and MySQL using the XAMPP Control Panel.
+
+3. Start Apache and MySQL from the XAMPP Control Panel.
+
 4. Create a MySQL database named `realestatephp`.
-5. Import your database SQL file into phpMyAdmin.
-6. Copy `config.example.php` to `config.php` and enter your local database credentials.
-7. Open the project in your browser:
-   `http://localhost/GOInvest%20Rent%20Ease%20Finder/`
+
+5. Import a compatible database SQL file into phpMyAdmin.
+
+6. Copy `config.example.php` and rename the copy to `config.php`.
+
+7. Update the database credentials in `config.php` to match your local MySQL configuration.
+
+8. Open the project in your browser:
+
+   ```text
+   http://localhost/GOInvest%20Rent%20Ease%20Finder/
+   ```
+
+## Project Purpose
+
+This project was developed to apply practical web development skills in building a property rental platform, working with databases and implementing user-facing and administrative functionality.
 
 ## Developer
 
-Joy Mirriam
+**Joy Mirriam**
 
-GitHub: https://github.com/joymirriam
+GitHub: [@joymirriam](https://github.com/joymirriam)
+
+**Repository:** [GOInvest Rent Ease Finder](https://github.com/joymirriam/GOInvest-Rent-Ease-Finder)
 
 ---
 
-This project was developed for academic and practical learning purposes.
+*Developed as an academic and practical learning project.*
